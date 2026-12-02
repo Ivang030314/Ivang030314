@@ -1,4 +1,4 @@
-Hello, my name is Ivan 👋
+#Hello, my name is Ivan 👋
 
 Hobby: Developer / Game Developer / 3D Artist
 
@@ -6,7 +6,7 @@ I am Russian developer who now lives in Dubai (UAE). I have been coding for two 
 
 I love creating games most of all. I also make games with Unity and Unreal Engine.
 
-Tools:
+##Tools:
 
 Languages – Python, Lua.
 
@@ -18,7 +18,7 @@ Hobbies – Game development, scripting, 3D design & animation and game function
 
 other hobbies - fishing and jui-jitsu
 
-What I Do
+##What I Do:
 
 I develop games and scripts (in Roblox mostly).
 
@@ -30,7 +30,13 @@ I program with Python and lua.
 
 I study and learn new skills.
 
-About me
+##links:
+
+[https://github.com/Ivang030314/Image_classifier_h5]
+
+[https://github.com/Ivang030314/blog_website]
+
+##About me:
 
 From – Russia; now living – Dubai.
 
@@ -41,5 +47,7 @@ Passion – Game development.
 Hobbies – design and animation and game development.
 
 Ongoing – I keep learning and building projects.
+
+JJK fan 😄
 
 You can view my repositories and projects (they are public)
