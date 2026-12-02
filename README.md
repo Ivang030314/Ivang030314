@@ -1,16 +1,45 @@
-## Hi there 👋
+Hello, my name is Ivan 👋
 
-<!--
-**Ivang030314/Ivang030314** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobby: Developer / Game Developer / 3D Artist
 
-Here are some ideas to get you started:
+I am Russian developer who now lives in Dubai (UAE). I have been coding for two years. During this time I mainly made games and tried programming languages, so I keep learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I loves creating games most of all. I also make games with Unity and Unreal Engine.
+
+Tools:
+
+Languages – Python, Lua.
+
+Game Engines – Roblox Studio, Unity, Unreal Engine.
+
+3D. Animation – Blender.
+
+Hobbies – Game development, scripting, 3D design & animation and game functionality.
+
+other hobbies - fishing and jui-jitsu
+
+What I Do
+
+I develop games and scripts (in Roblox mostly).
+
+I explore Unity and Unreal Engine.
+
+I Animate 3D objects in Blender.
+
+I program with Python and lua.
+
+I study and learn new skills.
+
+About me
+
+From – Russia; now living – Dubai.
+
+Coding experience – two years.
+
+Passion – Game development.
+
+Hobbies – design and animation and game development.
+
+Ongoing – I keep learning and building projects.
+
+You can view my repositories and projects (they are public)
