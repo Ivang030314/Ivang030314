@@ -4,7 +4,7 @@ Hobby: Developer / Game Developer / 3D Artist
 
 I am Russian developer who now lives in Dubai (UAE). I have been coding for two years. During this time I mainly made games and tried programming languages, so I keep learning.
 
-I loves creating games most of all. I also make games with Unity and Unreal Engine.
+I love creating games most of all. I also make games with Unity and Unreal Engine.
 
 Tools:
 
